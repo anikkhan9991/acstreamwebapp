@@ -1,0 +1,6 @@
+{
+  "name": "AC Stream TV Box Player",
+  "description": "A sleek, responsive, and fully immersive live streaming player for TV Boxes and desktops with smart categories, live search, favorite channel caching, image slider, and smooth dark/light mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
